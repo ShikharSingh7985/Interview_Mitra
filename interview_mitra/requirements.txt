@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+langchain
+langchain-google-genai
+sqlalchemy
+pydantic
+pandas
+matplotlib
+PyMuPDF
+python-multipart
+streamlit-mic-recorder
+SpeechRecognition
+pydub
+

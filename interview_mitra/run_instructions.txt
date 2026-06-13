@@ -1,0 +1,31 @@
+Interview Mitra - Windows Run Instructions
+
+1. Open PowerShell in this folder:
+   cd C:\Users\s4shi\Desktop\Interview_Mitra\interview_mitra
+
+2. Use the existing virtual environment from the parent folder:
+   ..\invenv\Scripts\activate
+
+3. Install dependencies:
+   python -m pip install -r requirements.txt
+
+4. Create your .env file:
+   copy .env.example .env
+
+5. Edit .env and add your Gemini API key:
+   GOOGLE_API_KEY=your_real_key_here
+
+6. Run the FastAPI backend:
+   uvicorn backend.main:app --reload
+
+7. Open a second PowerShell window, activate the same venv, and run Streamlit:
+   ..\invenv\Scripts\activate
+   streamlit run frontend/streamlit_app.py
+
+8. Open the Streamlit URL shown in the terminal.
+
+Notes:
+- The SQLite database is created automatically at data\interview_mitra.db.
+- If microphone transcription fails, type or edit the answer in the text box.
+- For non-WAV browser audio conversion, install ffmpeg and make sure it is on PATH.
+
